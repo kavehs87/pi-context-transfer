@@ -1,0 +1,9 @@
+# dependencies / host packages (supplied by Pi at runtime; dev-only symlinks locally)
+node_modules/
+
+# OS / editor
+.DS_Store
+*.log
+
+# local pi state
+.pi/
